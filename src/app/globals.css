@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  /* 60% Warm Low-Glare Slate Base */
+  --bg-canvas: #1c1b22;
+  --bg-surface: #25232e;
+  --bg-elevated: #2f2c3a;
+  --border-ink: #464156;
+  --shadow-ink: #121117;
+
+  /* Soft Warm Parchment Typography */
+  --text-primary: #efe9dc;
+  --text-secondary: #b9b1c4;
+
+  /* 30% Analogous Warm Retro Accents */
+  --accent-amber: #e8a55b;
+  --accent-coral: #e57a84;
+  --accent-gold: #e7c873;
+
+  /* 10% Calm Complementary Cool Accents */
+  --accent-cyan: #67c7cc;
+  --accent-mint: #6fd4a0;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-ink: var(--border-ink);
+
+  --color-alabaster: var(--text-primary);
+  --color-lavender: var(--text-secondary);
+
+  --color-amber-pop: var(--accent-amber);
+  --color-coral-pop: var(--accent-coral);
+  --color-gold-pop: var(--accent-gold);
+  --color-cyan-pop: var(--accent-cyan);
+  --color-mint-pop: var(--accent-mint);
+
+  --font-arcade: var(--next-font-arcade), monospace;
+  --font-sans: var(--next-font-sans), system-ui, sans-serif;
+  --font-mono: var(--next-font-mono), monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* Softened retro dot-matrix backdrop for comfortable long reading */
+.bg-retro-grid {
+  background-image:
+    radial-gradient(rgba(239, 233, 220, 0.055) 1px, transparent 1px),
+    radial-gradient(rgba(103, 199, 204, 0.045) 1px, transparent 1px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+/* Whisper-subtle analog scanline texture */
+.crt-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(0, 0, 0, 0.08) 4px,
+    rgba(0, 0, 0, 0.08) 5px
+  );
+}
+
+/* Balanced hard-offset retro frames */
+.retro-card {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-ink);
+  box-shadow: 4px 4px 0px var(--shadow-ink);
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.retro-card-cyan {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--accent-cyan);
+  box-shadow: 4px 4px 0px rgba(103, 199, 204, 0.24);
+}
+
+.retro-card-amber {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--accent-amber);
+  box-shadow: 4px 4px 0px rgba(232, 165, 91, 0.24);
+}
+
+.retro-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 2px solid currentColor;
+  box-shadow: 3px 3px 0px var(--shadow-ink);
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.retro-btn:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 5px 5px 0px var(--shadow-ink);
+}
+
+.retro-btn:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 2px 2px 0px var(--shadow-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .retro-card,
+  .retro-btn {
+    transition: none;
+  }
+}
