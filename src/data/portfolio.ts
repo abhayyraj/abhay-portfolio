@@ -318,14 +318,14 @@ export const CERTIFICATES: CertificateItem[] = [
     category: "Video Editing",
     driveUrl: "https://drive.google.com/file/d/1-d2CZ-kfou0Kl4TNymlSSddXMoRPo67z/view?usp=sharing",
   },
-  // {
-  //   id: "cert-03",
-  //   title: "Frontend & Software Engineering Credential",
-  //   issuer: "Platform / Issuer",
-  //   year: "2026",
-  //   category: "Frontend",
-  //   driveUrl: "https://drive.google.com/file/d/YOUR_GOOGLE_DRIVE_CERT_ID_3/view?usp=sharing",
-  // },
+  {
+    id: "cert-03",
+    title: "Color grading in Davinci Resolve: Beginner to Advanced",
+    issuer: "Udemy",
+    year: "2026",
+    category: "Video Editing",
+    driveUrl: "https://drive.google.com/file/d/12vM-6IfPLcCTXJh4TY2wHX4dN7EEdmNJ/view?usp=sharing",
+  },
 ];
 
 export const FRONTEND_SKILLS: FrontendSkillTier[] = [
